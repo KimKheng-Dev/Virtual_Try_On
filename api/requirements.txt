@@ -2,7 +2,7 @@ fastapi
 uvicorn[standard]
 pydantic
 python-multipart
-scikit-learn
+scikit-learn==1.8.0
 joblib
 numpy
 pandas
@@ -14,6 +14,7 @@ huggingface-hub
 python-dotenv
 opencv-contrib-python
 mediapipe
-torch
-torchvision
+torch==2.15.0
+torchvision==0.29.2
+timm
 onnxruntime

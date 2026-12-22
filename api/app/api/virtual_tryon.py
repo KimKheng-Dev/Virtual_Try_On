@@ -28,6 +28,12 @@ logger = logging.getLogger(__name__)
 
 router = APIRouter()
 
+OOTDIFFUSION_CATEGORY = {
+    GarmentCategory.UPPER_BODY: "Upper-body",
+    GarmentCategory.LOWER_BODY: "Lower-body",
+    GarmentCategory.DRESS: "Dress",
+}
+
 # Initialize Client
 OOTDIFFUSION_CLIENT = None
 VERTEXAI_CLIENT = None
@@ -177,7 +183,7 @@ async def virtual_try_on_dc(
         result = client.predict(
             vton_img=handle_file(str(vton_path)),
             garm_img=handle_file(str(garm_path)),
-            category=category.value,
+            category=OOTDIFFUSION_CATEGORY[category],
             n_samples=n_samples,
             n_steps=n_steps,
             image_scale=image_scale,

@@ -63,7 +63,7 @@ api/
 ## Project Setup
 
 ### Prerequisites
-- Python 3.11 or higher
+- Python 3.11 - 3.13.7
 - pip (Python package manager)
 - Virtual environment (recommended)
 
@@ -98,6 +98,8 @@ api/
    MODEL_DECISION_TREE_PATH="models/decision_tree_model.pkl"
    MODEL_NEURAL_NETWORK_PATH="models/mlp_model.pkl"
    MODEL_VERSION="dev"
+   FEATURE_SCALER_PATH="models/features_scaler.pkl"
+   CLOTHING_CLASSIFIER_MODEL_PATH="models/image_classification/clothing_classifier_moblienet_v2.onnx"
 
    GOOGLE_CLOUD_PROJECT=your-gcp-project-id
    GOOGLE_CLOUD_LOCATION=us-central1

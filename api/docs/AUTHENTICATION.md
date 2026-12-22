@@ -22,7 +22,7 @@ The OOTDiffusion model requires Hugging Face authentication to access the Gradio
 pip install huggingface-hub
 
 # Login with your token
-huggingface-cli login
+hf auth login
 ```
 
 When prompted, paste your Hugging Face token. Get your token from: https://huggingface.co/settings/tokens
@@ -43,7 +43,7 @@ export HF_TOKEN="hf_your_token_here"
 
 ```bash
 # Check if you're logged in
-huggingface-cli whoami
+hf auth whoami
 
 # Expected output: your_username
 ```
